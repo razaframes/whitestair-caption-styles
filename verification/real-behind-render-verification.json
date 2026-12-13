@@ -1,0 +1,28 @@
+{
+  "job": "job-1795599746-6964cfa1fa",
+  "project": "D:/Claude Skills & Prompts/work_job-1795599746-6964cfa1fa/remotion_project",
+  "demoWords": "Bring your story (demonstration, not transcript)",
+  "reports": [
+    {
+      "name": "real-caption-front",
+      "frames": 30,
+      "fps": 30,
+      "source": "source-video.mp4",
+      "foreground": "foreground.webm"
+    },
+    {
+      "name": "real-behind-whole-line",
+      "frames": 30,
+      "fps": 30,
+      "source": "source-video.mp4",
+      "foreground": "foreground.webm"
+    },
+    {
+      "name": "real-behind-main-word",
+      "frames": 30,
+      "fps": 30,
+      "source": "source-video.mp4",
+      "foreground": "foreground.webm"
+    }
+  ]
+}

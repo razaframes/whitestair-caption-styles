@@ -1,0 +1,61 @@
+{
+  "checks": {
+    "uiSyntax": true,
+    "uiControls": true,
+    "catalog77": true,
+    "modelsPresent": true,
+    "unknownStatus": true,
+    "missingSource": true,
+    "invalidModel": true,
+    "invalidFps": true,
+    "asyncCutout": true,
+    "outputBoundary": true,
+    "servedForeground": true,
+    "previewTraversal": true
+  },
+  "runtime": {
+    "providers": [
+      "rvm-local",
+      "u2netp-local"
+    ],
+    "models": {
+      "rvm": true,
+      "u2netp": true
+    },
+    "python_present": true,
+    "offline": true,
+    "quality": "RVM provides temporal person matting; U2-NetP detects salient objects. Review edges and movement."
+  },
+  "job": {
+    "job_id": "subject-8528193c9c87",
+    "status": "done",
+    "percent": 100,
+    "provider": "CPUExecutionProvider",
+    "frames": 30,
+    "foreground_video_path": "D:\\Claude Skills & Prompts\\Outputs\\Subject_Cutouts\\subject-8528193c9c87\\foreground.webm",
+    "source_video": "D:\\Claude Skills & Prompts\\Outputs\\Subject_Cutouts\\subject-8528193c9c87\\edited_source.mp4",
+    "fps": "30",
+    "duration_seconds": 1,
+    "width": 1080,
+    "height": 1920,
+    "runtime_seconds": 7.296,
+    "model": "rvm",
+    "model_sha256": "88d4531297118f595bf2fd60f6f566aec2e559393802d1f436c380f0cbbd2828",
+    "inference_seconds": 5.749,
+    "scene_resets": [],
+    "frame_sampling": "Nearest source CFR frame at each mask timestamp; no half-frame fps-filter phase shift.",
+    "mask_stats": [
+      {
+        "frame": 0,
+        "foreground_fraction": 0.7029079861111112,
+        "alpha_min": 0,
+        "alpha_max": 255
+      }
+    ],
+    "method": "Recurrent person matting with persistent temporal states.",
+    "limitations": "RVM is for people; U2-NetP is for salient subjects/objects. Difficult edges and occlusion still require visual review.",
+    "timeline_basis": "The supplied source, sampled on its normalized frame timeline.",
+    "preview_url": "/subject-cutouts/subject-8528193c9c87/foreground.webm",
+    "prepared_source_path": "D:\\Claude Skills & Prompts\\Outputs\\Subject_Cutouts\\subject-8528193c9c87\\edited_source.mp4"
+  }
+}

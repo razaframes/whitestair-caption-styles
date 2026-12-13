@@ -1,0 +1,32 @@
+[
+  {
+    "id": "estate-flash",
+    "frame": 8,
+    "ok": true
+  },
+  {
+    "id": "estate-flash",
+    "frame": 32,
+    "ok": true
+  },
+  {
+    "id": "estate-flash",
+    "frame": 58,
+    "ok": true
+  },
+  {
+    "id": "dyn-villa",
+    "frame": 8,
+    "ok": true
+  },
+  {
+    "id": "dyn-villa",
+    "frame": 32,
+    "ok": true
+  },
+  {
+    "id": "dyn-villa",
+    "frame": 58,
+    "ok": true
+  }
+]

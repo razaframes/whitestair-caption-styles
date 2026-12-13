@@ -1,0 +1,88 @@
+{
+  "checks": {
+    "jobCompleted": true,
+    "selectedVilla": true,
+    "bothEnginesPackaged": true,
+    "foregroundPackaged": true,
+    "offline195Fonts": true,
+    "actualNativeFrame": true
+  },
+  "job": {
+    "active": false,
+    "job_id": "job-1795602531-8bb1841ce2",
+    "stage": "Completed",
+    "percent": 100,
+    "log_history": [
+      "[15:28:51] Preparing a script-timed / 30fps / 9:16 video for style 'native-editorial-type'.",
+      "[15:28:51] No generated footage attached. The ZIP renderer uses its code-based graphic fallback; Flow prompts are separate and do not create or import clips.",
+      "[15:28:51] Prepared 1 source range(s), 1.00s. Footage and audio share the same timeline.",
+      "[15:28:51] Caption wording preserved; reused matching supplied_timestamps timestamps.",
+      "[15:28:51] Generating the foreground from the prepared edited source; source audio remains separate.",
+      "[15:29:07] Local foreground ready. Hair/detail and movement edges should be reviewed in the final preview.",
+      "[15:29:07] Primary palette locked; secondary styles are limited to selected component roles.",
+      "[15:29:07] Selected 0 individual text presets and 0 complete packs.",
+      "[15:29:07] Exported 1 continuous 10-second-or-shorter segment prompts.",
+      "[15:29:12] Created renderable Remotion ZIP with 1 beats, 3 caption words, and 1.00s runtime.",
+      "[15:29:12] The ZIP includes the Remotion source, narration, timed captions, and available selected SFX."
+    ],
+    "output_file": "job-1795602531-8bb1841ce2_production_plan.json",
+    "prompt_file": "job-1795602531-8bb1841ce2_Flow_Prompts.txt",
+    "package_file": "job-1795602531-8bb1841ce2_Remotion_Project.zip",
+    "video_file": null,
+    "hyperframes_file": null,
+    "error": null,
+    "start_time": 1795602531.0200682,
+    "workflow_type": "native-render",
+    "brief_file": null,
+    "raw_edit_file": null,
+    "asset_file": null,
+    "raw_edit_work_dir": null,
+    "next_step": null,
+    "flow_status": null,
+    "plan_status": null,
+    "execution_target": "flow-prompts",
+    "missing_visual_assets": []
+  },
+  "project": "D:/Claude Skills & Prompts/work_job-1795602531-8bb1841ce2/remotion_project",
+  "spec": {
+    "source_video": "D:/Claude Skills & Prompts/Working_Projects/05/cut.mp4",
+    "trim_start_seconds": 0,
+    "trim_end_seconds": 1,
+    "script_content": "Bring your story",
+    "word_timestamps": [
+      {
+        "text": "Bring",
+        "start": 0,
+        "end": 0.3
+      },
+      {
+        "text": "your",
+        "start": 0.3,
+        "end": 0.6
+      },
+      {
+        "text": "story",
+        "start": 0.6,
+        "end": 0.99
+      }
+    ],
+    "selected_style": "native-editorial-type",
+    "caption_style_id": "whitestair:dyn-villa",
+    "caption_position": "center",
+    "text_behind_subject": true,
+    "auto_subject_cutout": true,
+    "subject_cutout_model": "rvm",
+    "caption_main_word_only": true,
+    "output_fps": 30,
+    "output_width": 360,
+    "output_height": 640,
+    "audio_mode": "none",
+    "output_language": "en",
+    "execution_target": "native-render",
+    "render_output": false,
+    "automation_mode": "manual",
+    "project_kind": "talking_head",
+    "duration_seconds": 1
+  },
+  "sourceDemoWords": "Bring your story; sample text, not transcript"
+}

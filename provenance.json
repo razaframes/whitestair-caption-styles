@@ -1,0 +1,27 @@
+{
+  "source": "https://whitestair.com/static/js/main.6a86a735.js",
+  "capturedDate": "2026-11-23",
+  "presetCount": 77,
+  "visiblePresetCount": 74,
+  "additionalDefinition": "cyber",
+  "method": "Static AST extraction of public frontend constants and transitive rendering dependencies. No private backend access.",
+  "backendObtained": false,
+  "captionText": "Only placeholder samples are stored; project transcript and source video excluded.",
+  "behindPerson": "Public packed-matte compositor extracted; private segmentation backend not obtained. Local RVM temporal person matting and U2-NetP salient-object workers integrated and verified on real footage.",
+  "adapterChanges": [
+    "React imports",
+    "Explicit caller-provided timeline/context instead of editor state",
+    "Editable mouse handlers disabled",
+    "CSS animation clock paused and seeked for frame rendering"
+  ],
+  "sourceHash": "50048d79b703038518d00f2d08765b7f20962d815feb785db4e0a090e9066f85",
+  "currentAdditions": {
+    "renderer": "caption-renderer.20261125.mjs",
+    "date": "2026-11-25",
+    "styles": [
+      "estate-flash",
+      "dyn-villa"
+    ],
+    "source": "https://whitestair.com/static/js/main.4c6b03f0.js"
+  }
+}
