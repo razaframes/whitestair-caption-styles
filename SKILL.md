@@ -1,42 +1,46 @@
 ---
 name: whitestair-caption-styles
-description: Render any of 77 animated short-form video caption styles (Creator, Simple, Kinetic, Punch, Estate Flash, Villa, Luxe, Cyber, etc.) in Remotion with 195 offline fonts and full word-timestamp sync.
+description: Apply animated WhiteStair captions to short-form video using Remotion and word timestamps. Includes 84 options, offline fonts, WhatsApp notification banners, and behind-subject layering.
 ---
 
-# WhiteStair Caption Styles Skill
+# WhiteStair caption styles
 
-Use this skill whenever the user wants animated, viral short-form captions (TikTok, Instagram Reels, YouTube Shorts) rendered locally in Remotion or composited onto video with FFmpeg.
+Use the folder containing this file as the skill root. Look up the requested name in `presets.json` and match its exact `id`. Some names have a separate Dynamic variant. Preview with `preview.html` over a local HTTP server or open `WhiteStair-84.html` offline. Refer to `thumbnails/<id>.png` for a single frame.
 
-## Repository Contents
+## Motion Studio
 
-- `presets.json` — All 77 style definitions (`id`, `name`, `description`, `fontFamily`, `position`, `color`, `accentColor`, etc.).
-- `thumbnails/` — Rendered PNG previews for all 77 presets (`<id>.png`).
-- `WhiteStairCaptions.tsx` — Remotion React component that renders any preset from `presets.json`.
-- `caption-renderer.mjs` (+ `.20261123.mjs` / `.20261125.mjs`) — Core chunking, typography, and dynamic layout engine.
-- `captions.css` & `fonts.css` + `fonts/` — 195 offline font faces + CSS animations.
-- `preview.html` — Interactive browser preview for testing any preset.
+Use the preset's `libraryId` for `caption_style_id`. Preserve existing timestamps and the requested position. For a WhatsApp notification, use the following settings.
 
-## How to Use in a Remotion Project
+```json
+{
+  "caption_style_id": "whitestair:notification",
+  "caption_style_overrides": {"notifAppType": "whatsapp"}
+}
+```
 
-1. Copy `WhiteStairCaptions.tsx`, `caption-renderer*.mjs`, `captions.css` into `src/whitestair/`.
-2. Copy `fonts/` and `fonts.css` into `public/whitestair/`.
-3. Load a preset from `presets.json` and pass word timestamps (`{text, start, end}[]`):
+The original `clean` ID now displays as Clean Classic. Use `clean-2` for Clean and `clean-plain` for Clean 2. The `no-caption` preset intentionally renders nothing. Cyber remains selectable locally.
+
+## Standalone Remotion
+
+1. Copy `WhiteStairCaptions.tsx`, `caption-renderer.mjs`, `captions.css` and `presets.json` into `src/whitestair/`. Copy `fonts/` and `fonts.css` into `public/whitestair/`. The dated renderers are historical.
+2. Pass word timestamps in seconds on the edited timeline. Use the short preset ID for lookup. Apply overrides to a copy of the preset.
 
 ```tsx
 import {WhiteStairCaptions} from './whitestair/WhiteStairCaptions';
-import presetsData from './whitestair/presets.json';
+import data from './whitestair/presets.json';
 
-const preset = presetsData.presets.find((p) => p.id === 'creator');
+const preset = data.presets.find(p => p.id === 'editor-duo')!;
+const words = [
+  {text: 'Every', start: 0, end: 0.35},
+  {text: 'frame', start: 0.35, end: 0.8},
+  {text: 'counts', start: 0.8, end: 1.3},
+];
 
-<WhiteStairCaptions
-  words={words}
-  preset={preset}
-  position="bottom"
-/>
+export const Captions = () => (
+  <WhiteStairCaptions words={words} preset={preset} position="bottom" />
+);
 ```
 
-## Best Practices for Reels / Shorts (1080×1920)
+3. For behind-person captions, layer the full caption between the base video and a synchronized transparent foreground. To keep supporting words in front, add a second instance above the foreground with `plane="front-main"` on presets that mark the main word. See `BEHIND_PERSON_RESEARCH.md` for compositing background.
+4. Check the first word, a long line and the final word at delivery size. Adjust the safe area for platform controls. For a separate FFmpeg composite, render the transparent overlay with ProRes 4444 and match the base video's frame rate and duration.
 
-- **Instagram Safe Zone:** Wrap `<WhiteStairCaptions>` in a full-width `1080×1920` container scaled slightly (`transform: 'translateY(-120px) scale(0.78)'`, `transformOrigin: '50% 80%'`) so captions never clip on the left/right edges or collide with bottom/right-side platform UI.
-- **Audio & Video Sync:** Render the Remotion overlay as transparent ProRes 4444 (`--codec=prores --prores-profile=4444 --pixel-format=yuva444p10le --image-format=png --muted`) and composite over a strict CFR 30fps FFmpeg base video.
-- **Behind-Person Mode:** Set `plane="front-main"` with a foreground person matte (RVM / U2-NetP) layered between background video and captions; see `BEHIND_PERSON_RESEARCH.md`.

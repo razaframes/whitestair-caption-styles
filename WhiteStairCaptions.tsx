@@ -14,7 +14,14 @@ function loadFonts(){
   if(fontsReady)return fontsReady;
   fontsReady=new Promise<void>((resolve,reject)=>{
     const link=document.createElement('link');link.rel='stylesheet';link.href=staticFile('whitestair/fonts.css');
-    link.onload=()=>Promise.all(Array.from(document.fonts).map(f=>f.load())).then(()=>resolve(),reject);
+    link.onload=async()=>{
+      try {
+        // Keep concurrent local requests bounded across parallel Remotion tabs.
+        const faces=Array.from(document.fonts);
+        for(let i=0;i<faces.length;i+=12) await Promise.all(faces.slice(i,i+12).map(face=>face.load()));
+        resolve();
+      } catch(error) { reject(error); }
+    };
     link.onerror=()=>reject(new Error('Caption font files could not be loaded.'));
     document.head.appendChild(link);
   });return fontsReady;

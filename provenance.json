@@ -1,8 +1,8 @@
 {
-  "source": "https://whitestair.com/static/js/main.6a86a735.js",
-  "capturedDate": "2026-11-23",
-  "presetCount": 77,
-  "visiblePresetCount": 74,
+  "source": "https://whitestair.com/static/js/main.9b3c493f.js",
+  "capturedDate": "2026-12-15",
+  "presetCount": 84,
+  "visiblePresetCount": 83,
   "additionalDefinition": "cyber",
   "method": "Static AST extraction of public frontend constants and transitive rendering dependencies. No private backend access.",
   "backendObtained": false,
@@ -14,14 +14,23 @@
     "Editable mouse handlers disabled",
     "CSS animation clock paused and seeked for frame rendering"
   ],
-  "sourceHash": "50048d79b703038518d00f2d08765b7f20962d815feb785db4e0a090e9066f85",
+  "sourceHash": "c800376533c2159728c2461abd3427e8d770af5175d46fb4fea26d2c18f2cadb",
   "currentAdditions": {
-    "renderer": "caption-renderer.20261125.mjs",
-    "date": "2026-11-25",
+    "date": "2026-12-15",
     "styles": [
-      "estate-flash",
-      "dyn-villa"
+      "headline-2",
+      "clean-2",
+      "clean-plain",
+      "girly-serif",
+      "girly-pop",
+      "girly-combo",
+      "editor-duo"
     ],
-    "source": "https://whitestair.com/static/js/main.4c6b03f0.js"
-  }
+    "renderer": "caption-renderer.mjs"
+  },
+  "rendererSource": "https://whitestair.com/static/js/app.69c28a9a.chunk.js",
+  "rendererHash": "0e9f63a8576445e3e0e3faeb890f099852341f003099fc7c9050e3e55e30670d",
+  "stylesheet": "https://whitestair.com/static/css/main.03a852f3.css",
+  "stylesheetHash": "b73627f8e873f0f0a712b35dbc798e31e1f6cf40f8e083153c18b95199228423",
+  "visibilityBasis": "Public definitions excluding hidden Cyber. Includes No Caption. Does not count account-specific custom themes."
 }

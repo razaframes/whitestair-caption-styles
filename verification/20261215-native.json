@@ -1,0 +1,506 @@
+[
+  {
+    "id": "no-caption",
+    "frame": 32,
+    "pix": 0,
+    "edge": 0
+  },
+  {
+    "id": "headline-2",
+    "frame": 82,
+    "pix": 14179,
+    "edge": 0
+  },
+  {
+    "id": "clean-2",
+    "frame": 60,
+    "pix": 21326,
+    "edge": 0
+  },
+  {
+    "id": "girly-pop",
+    "frame": 6,
+    "pix": 23859,
+    "edge": 0
+  },
+  {
+    "id": "girly-serif",
+    "frame": 6,
+    "pix": 9506,
+    "edge": 0
+  },
+  {
+    "id": "clean-plain",
+    "frame": 48,
+    "pix": 12067,
+    "edge": 0
+  },
+  {
+    "id": "girly-combo",
+    "frame": 42,
+    "pix": 11563,
+    "edge": 0
+  },
+  {
+    "id": "mrbeast-classic",
+    "frame": 32,
+    "pix": 3177,
+    "edge": 0
+  },
+  {
+    "id": "editor-duo",
+    "frame": 48,
+    "pix": 10670,
+    "edge": 0
+  },
+  {
+    "id": "handwritten",
+    "frame": 32,
+    "pix": 3626,
+    "edge": 0
+  },
+  {
+    "id": "solo",
+    "frame": 32,
+    "pix": 3012,
+    "edge": 0
+  },
+  {
+    "id": "master",
+    "frame": 32,
+    "pix": 11147,
+    "edge": 0
+  },
+  {
+    "id": "typo-simple",
+    "frame": 32,
+    "pix": 6814,
+    "edge": 0
+  },
+  {
+    "id": "podcast",
+    "frame": 32,
+    "pix": 5994,
+    "edge": 0
+  },
+  {
+    "id": "discipline",
+    "frame": 32,
+    "pix": 5282,
+    "edge": 0
+  },
+  {
+    "id": "kinetic",
+    "frame": 32,
+    "pix": 4075,
+    "edge": 0
+  },
+  {
+    "id": "impact-glow",
+    "frame": 32,
+    "pix": 17472,
+    "edge": 0
+  },
+  {
+    "id": "impact-2",
+    "frame": 32,
+    "pix": 18384,
+    "edge": 0
+  },
+  {
+    "id": "clean",
+    "frame": 32,
+    "pix": 11666,
+    "edge": 0
+  },
+  {
+    "id": "hook",
+    "frame": 32,
+    "pix": 574,
+    "edge": 0
+  },
+  {
+    "id": "red-wipe",
+    "frame": 32,
+    "pix": 9658,
+    "edge": 0
+  },
+  {
+    "id": "headline",
+    "frame": 71,
+    "pix": 8858,
+    "edge": 0
+  },
+  {
+    "id": "vogue",
+    "frame": 32,
+    "pix": 25397,
+    "edge": 0
+  },
+  {
+    "id": "punch",
+    "frame": 32,
+    "pix": 18791,
+    "edge": 0
+  },
+  {
+    "id": "cook",
+    "frame": 32,
+    "pix": 138096,
+    "edge": 0
+  },
+  {
+    "id": "slam",
+    "frame": 32,
+    "pix": 26661,
+    "edge": 0
+  },
+  {
+    "id": "scatter",
+    "frame": 32,
+    "pix": 1805,
+    "edge": 0
+  },
+  {
+    "id": "creator",
+    "frame": 39,
+    "pix": 6916,
+    "edge": 0
+  },
+  {
+    "id": "creator-2",
+    "frame": 32,
+    "pix": 8453,
+    "edge": 0
+  },
+  {
+    "id": "estate-1",
+    "frame": 32,
+    "pix": 4292,
+    "edge": 0
+  },
+  {
+    "id": "estate",
+    "frame": 32,
+    "pix": 7433,
+    "edge": 0
+  },
+  {
+    "id": "estate-2",
+    "frame": 32,
+    "pix": 5418,
+    "edge": 0
+  },
+  {
+    "id": "estate-3",
+    "frame": 32,
+    "pix": 4469,
+    "edge": 0
+  },
+  {
+    "id": "story",
+    "frame": 32,
+    "pix": 1696,
+    "edge": 0
+  },
+  {
+    "id": "estate-flash",
+    "frame": 32,
+    "pix": 2247,
+    "edge": 0
+  },
+  {
+    "id": "cyber",
+    "frame": 32,
+    "pix": 18231,
+    "edge": 0
+  },
+  {
+    "id": "creator-3",
+    "frame": 32,
+    "pix": 15473,
+    "edge": 0
+  },
+  {
+    "id": "creator-4",
+    "frame": 32,
+    "pix": 33001,
+    "edge": 75
+  },
+  {
+    "id": "crazy",
+    "frame": 32,
+    "pix": 11265,
+    "edge": 0
+  },
+  {
+    "id": "crazy-2",
+    "frame": 32,
+    "pix": 9257,
+    "edge": 0
+  },
+  {
+    "id": "spark",
+    "frame": 32,
+    "pix": 12411,
+    "edge": 0
+  },
+  {
+    "id": "gamer",
+    "frame": 6,
+    "pix": 7216,
+    "edge": 0
+  },
+  {
+    "id": "cursive-highlight",
+    "frame": 32,
+    "pix": 3583,
+    "edge": 0
+  },
+  {
+    "id": "popular",
+    "frame": 32,
+    "pix": 5917,
+    "edge": 0
+  },
+  {
+    "id": "word-highlight",
+    "frame": 32,
+    "pix": 3375,
+    "edge": 0
+  },
+  {
+    "id": "perfect",
+    "frame": 32,
+    "pix": 2079,
+    "edge": 0
+  },
+  {
+    "id": "editor",
+    "frame": 32,
+    "pix": 13168,
+    "edge": 0
+  },
+  {
+    "id": "focus",
+    "frame": 32,
+    "pix": 5798,
+    "edge": 0
+  },
+  {
+    "id": "open",
+    "frame": 32,
+    "pix": 5879,
+    "edge": 0
+  },
+  {
+    "id": "hind",
+    "frame": 32,
+    "pix": 10162,
+    "edge": 0
+  },
+  {
+    "id": "karaoke-classic",
+    "frame": 32,
+    "pix": 14346,
+    "edge": 0
+  },
+  {
+    "id": "boxed",
+    "frame": 32,
+    "pix": 17277,
+    "edge": 16
+  },
+  {
+    "id": "notification",
+    "frame": 32,
+    "pix": 13305,
+    "edge": 0
+  },
+  {
+    "id": "mint-punch",
+    "frame": 32,
+    "pix": 5129,
+    "edge": 0
+  },
+  {
+    "id": "dynamic-sliding-highlight",
+    "frame": 32,
+    "pix": 10858,
+    "edge": 0
+  },
+  {
+    "id": "popup-chat-bubble",
+    "frame": 32,
+    "pix": 21010,
+    "edge": 0
+  },
+  {
+    "id": "popup-chat-bubble-left",
+    "frame": 32,
+    "pix": 21015,
+    "edge": 0
+  },
+  {
+    "id": "glowly-1",
+    "frame": 32,
+    "pix": 5111,
+    "edge": 0
+  },
+  {
+    "id": "shine-1",
+    "frame": 32,
+    "pix": 2795,
+    "edge": 0
+  },
+  {
+    "id": "fusion-1",
+    "frame": 32,
+    "pix": 5106,
+    "edge": 0
+  },
+  {
+    "id": "triple",
+    "frame": 32,
+    "pix": 15995,
+    "edge": 0
+  },
+  {
+    "id": "smooth",
+    "frame": 32,
+    "pix": 8039,
+    "edge": 0
+  },
+  {
+    "id": "smooth-fusion",
+    "frame": 32,
+    "pix": 5232,
+    "edge": 0
+  },
+  {
+    "id": "girly-sparkle",
+    "frame": 32,
+    "pix": 5552,
+    "edge": 0
+  },
+  {
+    "id": "bubble-pop",
+    "frame": 32,
+    "pix": 13896,
+    "edge": 0
+  },
+  {
+    "id": "spotlight",
+    "frame": 32,
+    "pix": 1632,
+    "edge": 0
+  },
+  {
+    "id": "sticker",
+    "frame": 32,
+    "pix": 18902,
+    "edge": 0
+  },
+  {
+    "id": "ransom",
+    "frame": 32,
+    "pix": 6337,
+    "edge": 0
+  },
+  {
+    "id": "ransom-animate",
+    "frame": 32,
+    "pix": 5556,
+    "edge": 0
+  },
+  {
+    "id": "torn-paper",
+    "frame": 32,
+    "pix": 9158,
+    "edge": 0
+  },
+  {
+    "id": "glow-word",
+    "frame": 32,
+    "pix": 5996,
+    "edge": 0
+  },
+  {
+    "id": "shadow-3d",
+    "frame": 32,
+    "pix": 21809,
+    "edge": 0
+  },
+  {
+    "id": "gilded",
+    "frame": 32,
+    "pix": 17904,
+    "edge": 0
+  },
+  {
+    "id": "oneword-pill",
+    "frame": 32,
+    "pix": 21873,
+    "edge": 0
+  },
+  {
+    "id": "dyn-estate",
+    "frame": 32,
+    "pix": 2937,
+    "edge": 0
+  },
+  {
+    "id": "dyn-classic",
+    "frame": 32,
+    "pix": 5133,
+    "edge": 0
+  },
+  {
+    "id": "dyn-creator",
+    "frame": 32,
+    "pix": 12683,
+    "edge": 0
+  },
+  {
+    "id": "dyn-simple",
+    "frame": 32,
+    "pix": 3414,
+    "edge": 0
+  },
+  {
+    "id": "dyn-poster",
+    "frame": 32,
+    "pix": 2007,
+    "edge": 0
+  },
+  {
+    "id": "dyn-doctor",
+    "frame": 32,
+    "pix": 13136,
+    "edge": 0
+  },
+  {
+    "id": "dyn-luxe",
+    "frame": 32,
+    "pix": 4514,
+    "edge": 0
+  },
+  {
+    "id": "dyn-villa",
+    "frame": 32,
+    "pix": 2944,
+    "edge": 0
+  },
+  {
+    "id": "script-mix",
+    "frame": 32,
+    "pix": 5173,
+    "edge": 0
+  },
+  {
+    "id": "scribble",
+    "frame": 32,
+    "pix": 18767,
+    "edge": 0
+  }
+]
